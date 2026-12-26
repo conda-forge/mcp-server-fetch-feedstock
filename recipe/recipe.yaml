@@ -1,6 +1,6 @@
 context:
   name: mcp-server-fetch
-  version: "2026.12.11"
+  version: "2026.12.25"
 
 package:
   name: ${{ name }}
@@ -8,7 +8,7 @@ package:
 
 source:
   - url: https://pypi.org/packages/source/${{ name[0] }}/${{ name | replace('-','_') }}/${{ name | replace('-','_') }}-${{ version }}.tar.gz
-    sha256: 56d81da595b1ead72cbc53c6d4523ed5e215be49a43d9fca527a4359fcfe1868
+    sha256: c5e5757b70bcf78d30e02995774b39e4a5384cae9211c1642758f137d99ba099
 
 build:
   script: ${{ PYTHON }} -m pip install .
